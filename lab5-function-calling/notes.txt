@@ -1,0 +1,14 @@
+Hello! I'm your AI assistant. Ask me anything about your knowledge base.
+set light brightness to zero
+I can set the brightness to zero, but the system requires a color temperature setting as well. Would you like it to be set to `daylight`, `cool`, or `warm`?
+cool
+
+
+I can set the lights to `cool`, but I also need to know the desired brightness level (0-100) to perform this action. Could you please specify the brightness?
+
+cool, 20
+
+
+set light to cool, 20
+
+Turn the lights down to a romantic level

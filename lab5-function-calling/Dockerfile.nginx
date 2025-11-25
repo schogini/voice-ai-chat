@@ -1,0 +1,12 @@
+# Use the official Nginx image from Docker Hub
+FROM nginx:alpine
+
+# Copy the static HTML files to the Nginx html directory
+COPY widget.html /usr/share/nginx/html/widget.html
+COPY google.html /usr/share/nginx/html/google.html
+
+# Copy the custom Nginx configuration
+COPY nginx/nginx.conf /etc/nginx/nginx.conf
+
+# Expose port 80
+EXPOSE 80
